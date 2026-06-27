@@ -1,0 +1,212 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f3f4f6;
+  --dark: #111111;
+  --card: #ffffff;
+  --muted: #666666;
+  --border: #e5e7eb;
+  --accent: #ff7a00;
+  --danger: #9b111e;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+}
+
+.hero {
+  min-height: 230px;
+  display: flex;
+  align-items: end;
+  padding: 32px 20px;
+  background:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.80)),
+    radial-gradient(circle at top right, #ff7a00, #111111 50%);
+  color: white;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 10vw, 5rem);
+  line-height: .95;
+}
+
+.subtitle {
+  max-width: 650px;
+  font-size: 1.05rem;
+  color: #e5e7eb;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: .75rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+main {
+  max-width: 950px;
+  margin: -28px auto 40px;
+  padding: 0 16px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 22px;
+  padding: 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 28px rgba(0,0,0,.08);
+}
+
+.today-card {
+  display: grid;
+  gap: 16px;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 1.7rem;
+}
+
+.hidden {
+  display: none;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+button {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 15px 16px;
+  background: var(--dark);
+  color: white;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #e5e7eb;
+  color: var(--dark);
+}
+
+button.danger {
+  background: var(--danger);
+}
+
+.exercise {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+
+.exercise input {
+  margin-top: 4px;
+  transform: scale(1.2);
+}
+
+.exercise.done label {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+label {
+  display: block;
+  font-weight: 800;
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+input, select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  font-size: 1rem;
+  background: white;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.stat-card h2 {
+  font-size: 2.3rem;
+  margin-bottom: 0;
+}
+
+.stat-card p:last-child {
+  margin: 0;
+  color: var(--muted);
+}
+
+.timer {
+  border: 1px dashed #cbd5e1;
+  border-radius: 18px;
+  padding: 16px;
+  margin: 18px 0;
+  text-align: center;
+}
+
+.timer h3 {
+  font-size: 3rem;
+  margin: 8px 0;
+}
+
+.progress-item {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+
+.schedule {
+  display: grid;
+  gap: 10px;
+}
+
+.schedule div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+}
+
+.schedule span {
+  color: var(--muted);
+  text-align: right;
+}
+
+.danger-zone p {
+  color: var(--muted);
+}
+
+@media (min-width: 720px) {
+  .today-card {
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+  }
+
+  .button-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}

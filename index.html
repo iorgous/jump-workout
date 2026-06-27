@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Basketball Legs</title>
+  <meta name="theme-color" content="#111111" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-title" content="Basketball Legs" />
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">12-Week Program</p>
+      <h1>Basketball Legs</h1>
+      <p class="subtitle">Wake up your bounce, lose the heavy-leg feeling, and stay ready for Saturday basketball.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card today-card">
+      <div>
+        <p class="eyebrow">Today</p>
+        <h2 id="todayTitle">Loading...</h2>
+        <p id="todayDescription">Loading app...</p>
+      </div>
+
+      <div class="button-row">
+        <button id="showWorkoutBtn">Start Workout</button>
+        <button id="installBtn" class="secondary hidden">Install App</button>
+      </div>
+    </section>
+
+    <section id="workoutSection" class="card hidden">
+      <div class="section-header">
+        <h2 id="workoutTitle"></h2>
+        <p id="workoutNote"></p>
+      </div>
+
+      <div id="exerciseList"></div>
+
+      <div class="timer">
+        <p>Rest Timer</p>
+        <h3 id="timerDisplay">01:00</h3>
+        <div class="button-row">
+          <button id="startTimerBtn">Start 60s</button>
+          <button id="resetTimerBtn" class="secondary">Reset</button>
+        </div>
+      </div>
+
+      <button id="completeWorkoutBtn">Complete Workout</button>
+    </section>
+
+    <section class="grid">
+      <div class="card stat-card">
+        <p class="eyebrow">Streak</p>
+        <h2 id="streakCount">0</h2>
+        <p>completed workouts</p>
+      </div>
+
+      <div class="card stat-card">
+        <p class="eyebrow">Goal</p>
+        <h2>175–180</h2>
+        <p>target playing weight</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Weekly Progress</h2>
+
+      <label for="weekSelect">Week</label>
+      <select id="weekSelect"></select>
+
+      <label for="weightInput">Weight</label>
+      <input id="weightInput" type="number" placeholder="190" />
+
+      <label for="rimInput">Rim Touch / Dunk Notes</label>
+      <input id="rimInput" type="text" placeholder="Touched rim, grabbed rim, dunk attempt..." />
+
+      <label for="legsInput">How did your legs feel?</label>
+      <select id="legsInput">
+        <option value="">Choose one</option>
+        <option>Heavy</option>
+        <option>Okay</option>
+        <option>Light</option>
+        <option>Explosive</option>
+      </select>
+
+      <button id="saveProgressBtn">Save Weekly Progress</button>
+    </section>
+
+    <section class="card">
+      <h2>Progress Log</h2>
+      <div id="progressLog"></div>
+    </section>
+
+    <section class="card">
+      <h2>Program Schedule</h2>
+      <div class="schedule">
+        <div><strong>Mon</strong><span>Power + Box Jumps</span></div>
+        <div><strong>Wed</strong><span>Strength</span></div>
+        <div><strong>Fri</strong><span>Quickness</span></div>
+        <div><strong>Sat</strong><span>Basketball</span></div>
+        <div><strong>Desk Reset</strong><span>Squats, calf raises, walk</span></div>
+      </div>
+    </section>
+
+    <section class="card danger-zone">
+      <h2>Reset</h2>
+      <p>This clears saved progress from this browser.</p>
+      <button id="resetAllBtn" class="danger">Reset All Progress</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
